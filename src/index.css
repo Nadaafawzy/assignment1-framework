@@ -1,0 +1,153 @@
+body {
+    overflow-x: hidden;
+}
+
+footer {
+    background-color: #2c3e50;
+}
+
+.Copyright {
+    background-color: #1a252f;
+}
+
+.navbar {
+    background-color: #2c3e50;
+    font-size: 16px;
+}
+
+.navbar-brand {
+    font-size: 32px;
+}
+
+.home,
+.about,
+.NotFound {
+    background-color: #1abc9c;
+}
+
+.about ,.NotFound{
+    padding-block: 125px;
+}
+
+.navbar .nav-link.active.active {
+    background-color: #1abc9c;
+    border-radius: 10px;
+    color: white !important;
+}
+.navbar-collapse.collapse.show{
+   background-color: #2c3e50;
+   padding-bottom: 15px;
+   width: 100vw;
+   position:absolute;
+   top:100%;
+   left:0;
+   z-index:9999;
+  .navbar .nav-link.active.active{
+    width: auto;
+  }
+}
+
+img {
+    width: 250px;
+}
+
+.line {
+    width: 80px;
+    height: 4px;
+}
+
+div.home {
+    height: auto;
+}
+
+div.about {
+    height: auto;
+}
+
+/* Contact Page Styles */
+.contact-container {
+    height:auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+}
+
+.contact-header {
+    text-align: center;
+    padding-top: 1rem;
+    color: #2c3e50;
+}
+
+.contact-header h2 {
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.contact-header-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.contact-header-divider .line {
+    background-color: #2c3e50;
+    margin: 0 0.75rem;
+}
+
+.contact-header-divider i {
+    color: #2c3e50;
+}
+
+.contact-form {
+    width: 55%;
+    padding: 1rem;
+    margin: 0px auto;
+}
+
+.Btn {
+    background-color: #16a085;
+    color: #fff;
+    border: none;
+    padding: 8px;
+    border-radius: 10px;
+    margin-block: 10px;
+}
+
+/*portfolio*/
+.layer:hover {
+    background-color: #1abc9ce6;
+}
+
+.layer:hover i {
+    display: block !important;
+
+}
+
+.layer {
+    background-color: transparent;
+    transition: 500ms;
+}
+
+/* Modal Styles */
+.modal.d-block {
+    background-color: rgba(44, 62, 80, 0.9) !important;
+}
+
+.modal-content {
+    background-color: transparent;
+    border: none;
+}
+
+.modal-header {
+    border: none;
+    padding: 1rem 1rem 0 1rem;
+}
+
+
+.modal-body img {
+    width: 600px;
+}
